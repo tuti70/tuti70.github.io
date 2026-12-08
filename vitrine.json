@@ -1,0 +1,1505 @@
+{
+  "perfil": {
+    "nome": "Otuti",
+    "frase": "Carro, setup e tecnologia",
+    "foto": "foto.jpg",
+    "botoes": [
+      {
+        "rotulo": "YouTube",
+        "url": "https://www.youtube.com/@otuti"
+      },
+      {
+        "rotulo": "TikTok",
+        "url": "https://www.tiktok.com/@uaieotuti"
+      },
+      {
+        "rotulo": "Instagram",
+        "url": "https://www.instagram.com/otuti_70/"
+      },
+      {
+        "rotulo": "Otuti Joga",
+        "url": "https://www.youtube.com/@otutiJoga"
+      },
+      {
+        "rotulo": "Seja membro",
+        "url": "https://www.youtube.com/channel/UCrlEoFms0QVAM_RB1rbHZbQ/join"
+      },
+      {
+        "rotulo": "PIX",
+        "url": "https://livepix.gg/otuti"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "slug": "revisao-208",
+      "youtube": "vFMhPDQcx9Y",
+      "titulo": "Revisão Peugeot 208: óleo 5W30, filtros e freio a tambor",
+      "data": "2026-11-25",
+      "views": 142,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Óleo 5W30",
+          "url": "https://meli.la/1FbHipG",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Filtro de óleo original Peugeot 208 1.6 (9818914980)",
+          "url": "https://meli.la/2MqRbNn",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Filtro de combustível Peugeot 208 1.6",
+          "url": "https://meli.la/27ru1dT",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "filtro-ar-rs-208",
+      "youtube": "v3g9azo-3HI",
+      "titulo": "Instalei Filtro de Ar Esportivo RS Filters no Peugeot 208! O som MUDOU?",
+      "data": "2026-09-10",
+      "views": 1527,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Filtro de Ar Esportivo RS Peugeot 208 1.6",
+          "url": "https://meli.la/1uC6xj8",
+          "loja": "Mercado Livre",
+          "grupo": "LINKS DE COMPRA RS"
+        },
+        {
+          "nome": "Filtro de Ar Esportivo RS Peugeot 208 1.0",
+          "url": "https://meli.la/2nnj6qt",
+          "loja": "Mercado Livre",
+          "grupo": "LINKS DE COMPRA RS"
+        },
+        {
+          "nome": "Código do Filtro de Ar de Cabine/Ar-Condicionado (Cód. 9833350880)",
+          "url": "https://meli.la/2yNGmwq",
+          "loja": "Mercado Livre",
+          "grupo": "CÓDIGOS E REVISÃO DE PEÇAS"
+        },
+        {
+          "nome": "Filtro de Ar do Motor Original 1.6 16V (Cód. 9835123980)",
+          "url": "https://meli.la/1msHPpT",
+          "loja": "Mercado Livre",
+          "grupo": "CÓDIGOS E REVISÃO DE PEÇAS"
+        },
+        {
+          "nome": "Filtro de Ar do Motor Original 1.0 (Cód. 9851412980)",
+          "url": "https://meli.la/1aUNCvK",
+          "loja": "Mercado Livre",
+          "grupo": "CÓDIGOS E REVISÃO DE PEÇAS"
+        }
+      ]
+    },
+    {
+      "slug": "luz-cortesia-208",
+      "youtube": "iwy0ZbNin8Y",
+      "titulo": "Instalei luz de cortesia no Peugeot 208 (Queimei um fusível!)",
+      "data": "2026-01-22",
+      "views": 1101,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Luz de Cortesia Traseira: Código da peça 3B0947113 (Original VW Polo/Fox/Golf)",
+          "url": "https://lista.mercadolivre.com.br/3b0947113-original-vw-polo-fox-golf?matt_word=arhturreantonormandovasconce&matt_tool=35299560",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Conector Macho",
+          "url": "https://s.click.aliexpress.com/e/_c3hvl7pH",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Fita LED Dinâmica (Porta-malas)",
+          "url": "https://s.click.aliexpress.com/e/_c42POfp9",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Fios para o Chicote",
+          "url": "https://mercadolivre.com/sec/16E59ey",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "dashcam-ddpai",
+      "youtube": "QoJ9XiB6kRw",
+      "titulo": "Como instalar Dashcam sem fios aparentes: DDPAI N3 Dual + Adaptador OBD",
+      "data": "2026-01-08",
+      "views": 17320,
+      "destaque": true,
+      "produtos": [
+        {
+          "nome": "OBD DDPAI Intelligent",
+          "url": "https://meli.la/2WgQDMT",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "DDPAI Mola N3 Pro Dash Cam",
+          "url": "https://s.click.aliexpress.com/e/_c43memZz",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "DDPAI Mola N3 Pro Dash Cam",
+          "url": "https://mercadolivre.com/sec/2cHpMiT",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "DDPAI Dash Cam N1",
+          "url": "https://s.click.aliexpress.com/e/_c3clzl9p",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "DDPAI Dash Cam N1",
+          "url": "https://mercadolivre.com/sec/23UhSTJ",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "DDPAI Dash Cam Z50 Pro",
+          "url": "https://s.click.aliexpress.com/e/_c4F6otUJ",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Cartão memória 256gb DDPAI",
+          "url": "https://meli.la/22xQVbd",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "mods-208",
+      "youtube": "zTQSiKZexHc",
+      "titulo": "Primeiros Mods para o Peugeot 208: Seta Sequencial e LEDs Internos",
+      "data": "2025-09-19",
+      "views": 600,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Pisca espelho lateral",
+          "url": "https://s.click.aliexpress.com/e/_c3K5ZW4n",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Decorativo interior adesivo",
+          "url": "https://s.click.aliexpress.com/e/_c33efhQr",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Tapete Bandeja Porta Malas",
+          "url": "https://mercadolivre.com/sec/1TV47Jf",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Kit Lampadas Led Novo Peugeot 208 6000k",
+          "url": "https://meli.la/1ZVtnQZ",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Mini Haste Antena Teto 6cm",
+          "url": "https://mercadolivre.com/sec/2bRqcXS",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "fifine-h13",
+      "youtube": "vURtZ0Lbtdo",
+      "titulo": "Headset Barato com som de Profissional? Review Fifine H13",
+      "data": "2025-08-28",
+      "views": 216,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Site da FIFINE",
+          "url": "https://fifinemicrophone.com",
+          "loja": "Site oficial",
+          "grupo": ""
+        },
+        {
+          "nome": "Headset FIFINE AmpliGame H13",
+          "url": "https://s.click.aliexpress.com/e/_onFHhn7",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Headset FIFINE AmpliGame H13",
+          "url": "https://meli.la/2pcD1x7",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Meu headset, Logitech G PRO X 2 LIGHTSPEED",
+          "url": "https://meli.la/1ptEX9X",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "nzxt-h6-flow",
+      "youtube": "PzsvtarBPHY",
+      "titulo": "Troquei meu GABINETE GAMER - NZXT H6 Flow",
+      "data": "2025-07-22",
+      "views": 1210,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Gabinete NZXT H6 Flow RGB",
+          "url": "https://meli.la/23DpD5B",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Fans NZXT F140 RGB Duo (as 2 de baixo)",
+          "url": "https://mercadolivre.com/sec/1P2SDSZ",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Adaptador USB 9 pinos 1 para 2 (pro controlador RGB)",
+          "url": "https://meli.la/1rGRFVG",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Suporte de placa de vídeo Lian Li GB-002",
+          "url": "https://meli.la/2Ep2FoA",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Water cooler NZXT Kraken X63 280mm",
+          "url": "https://meli.la/28obgy7",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Meu gabinete antigo era o NZXT H510 Flow (o sucessor é o H5 Flow)",
+          "url": "https://mercadolivre.com/sec/29cfcBp",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "softbox-godox",
+      "youtube": "GWYgwUxMYsU",
+      "titulo": "Iluminação faz diferença sim! Softbox Godox 80cm com Grid",
+      "data": "2025-06-12",
+      "views": 3370,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Kit Softbox Godox 80cm com grid + tripé + soquete pra lâmpada",
+          "url": "https://mercadolivre.com/sec/2143MdK",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Lâmpada inteligente Elgin Color RGB 30W",
+          "url": "https://amzn.to/4aWEy6L",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Adaptador de rosca 1/4\" pra 3/8\" (a dica do Fael)",
+          "url": "https://s.click.aliexpress.com/e/_okZBWAC",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Bastão de luz Ulanzi VL119 (minha luz antiga)",
+          "url": "https://s.click.aliexpress.com/e/_DkCDkzd",
+          "loja": "AliExpress",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "monitor-oled",
+      "youtube": "9gQOYHw4bOQ",
+      "titulo": "Monitor OLED e tudo isso mesmo? SAMSUNG Odyssey OLED G6 360Hz 27\"",
+      "data": "2025-05-08",
+      "views": 41000,
+      "destaque": true,
+      "produtos": [
+        {
+          "nome": "Samsung Odyssey OLED G6 27\" 360Hz",
+          "url": "https://mercadolivre.com/sec/2gDEQo8",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "positivo-vision-r15",
+      "youtube": "8piibskmczg",
+      "titulo": "Agora a positivo não e mais sucata? -  Positivo Vision R15",
+      "data": "2025-04-17",
+      "views": 2582,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Notebook Positivo Vision R15",
+          "url": "https://meli.la/2to5DKf",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Site oficial da Positivo (onde meu avô comprou)",
+          "url": "https://www.meupositivo.com.br/",
+          "loja": "Site oficial",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "fifine-d6",
+      "youtube": "291FIDsFjpE",
+      "titulo": "Isso e para vc que faz live streams - FIFINE D6",
+      "data": "2025-03-24",
+      "views": 3119,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Controlador de fluxo FIFINE AmpliGame D6",
+          "url": "https://s.click.aliexpress.com/e/_ooQ2bmX",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Site oficial da FIFINE",
+          "url": "https://fifinemicrophone.com",
+          "loja": "Site oficial",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "headset-gprox2",
+      "youtube": "5NFAkDcIaKg",
+      "titulo": "O melhor headset para FPS: Logitech G PRO X 2 testado",
+      "data": "2025-01-28",
+      "views": 11072,
+      "destaque": true,
+      "produtos": [
+        {
+          "nome": "Headset Logitech G PRO X 2 LIGHTSPEED",
+          "url": "https://meli.la/1ptEX9X",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Headset Logitech G PRO X 2 LIGHTSPEED",
+          "url": "https://amzn.to/4jU95aA",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Mixer FIFINE SC3 (o que eu ligo no dongle)",
+          "url": "https://s.click.aliexpress.com/e/_DEoqCUR",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Interface de áudio Maono Caster C2 Neo",
+          "url": "https://meli.la/1KJqvX8",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "attack-shark-x11-k86",
+      "youtube": "8WGF5KM_zHA",
+      "titulo": "Melhor combinação Mouse e Teclado sem fio - Attack Shark X11 e K86 TKL com Telinha",
+      "data": "2025-01-14",
+      "views": 716,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Mouse Attack Shark X11 com base de carregamento",
+          "url": "https://s.click.aliexpress.com/e/_optH0OD",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Teclado Attack Shark K86 com telinha",
+          "url": "https://s.click.aliexpress.com/e/_c4sKOSgH",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Teclado Attack Shark K86",
+          "url": "https://meli.la/1bprEQG",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Meu teclado, Logitech G915 TKL",
+          "url": "https://meli.la/1CSAMYy",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Meu mouse, Logitech G PRO X Superlight 2",
+          "url": "https://amzn.to/3zmfwB4",
+          "loja": "Amazon",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "mx-anywhere-3",
+      "youtube": "GxdcVuSnjkE",
+      "titulo": "O Mouse Compacto Que Impulsiona Sua Produtividade - Logitech MX Anywhere 3",
+      "data": "2024-12-03",
+      "views": 807,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Logitech MX Anywhere 3S (o modelo atual; loja oficial Logitech)",
+          "url": "https://meli.la/2gJ1iyu",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Mousepad Logitech Studio Series",
+          "url": "https://mercadolivre.com/sec/2pGAjac",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Logitech MX Master (loja oficial Logitech)",
+          "url": "https://meli.la/27RpjSA",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Meu mouse de jogo, Logitech G PRO X Superlight 2",
+          "url": "https://amzn.to/3zmfwB4",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Logi Options+ (programa do mouse)",
+          "url": "https://www.logitech.com/pt-br/software/logi-options-plus.html",
+          "loja": "Site oficial",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "cadeira-dt3-iryna",
+      "youtube": "VHfn8Nkcqww",
+      "titulo": "Adeus, dores nas costas! Olha só a minha nova cadeira “GAMER” - DT3 Office Iryna",
+      "data": "2024-11-11",
+      "views": 1812,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Cadeira DT3 Office Iryna",
+          "url": "https://meli.la/1uBjdwY",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Cadeira DT3 Office Alera",
+          "url": "https://mercadolivre.com/sec/1Z8Adkz",
+          "loja": "Mercado Livre",
+          "grupo": "CUSTO BENEFÍCIO"
+        }
+      ]
+    },
+    {
+      "slug": "fifine-bm88",
+      "youtube": "3p2sU3H8MrE",
+      "titulo": "Agora estou com Kit completo FIFINE - Suporte de microfone BM88",
+      "data": "2024-10-25",
+      "views": 1658,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Braço de microfone FIFINE BM88",
+          "url": "https://s.click.aliexpress.com/e/_DBujazP",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Site oficial da FIFINE",
+          "url": "https://fifinemicrophone.com",
+          "loja": "Site oficial",
+          "grupo": ""
+        },
+        {
+          "nome": "Mixer de áudio FIFINE AmpliGame SC3",
+          "url": "https://s.click.aliexpress.com/e/_DEoqCUR",
+          "loja": "AliExpress",
+          "grupo": "MEU KIT FIFINE"
+        },
+        {
+          "nome": "Microfone FIFINE AmpliGame AM8",
+          "url": "https://s.click.aliexpress.com/e/_DBApxqr",
+          "loja": "AliExpress",
+          "grupo": "MEU KIT FIFINE"
+        },
+        {
+          "nome": "Cabo de microfone XLR balanceado Santo Angelo",
+          "url": "https://mercadolivre.com/sec/2ASHWDL",
+          "loja": "Mercado Livre",
+          "grupo": "MEU KIT FIFINE"
+        },
+        {
+          "nome": "Braço de microfone VIJIM LS24",
+          "url": "https://s.click.aliexpress.com/e/_c4d6TRVj",
+          "loja": "AliExpress",
+          "grupo": "MEU KIT FIFINE"
+        }
+      ]
+    },
+    {
+      "slug": "mousepad-dubrenx",
+      "youtube": "SzCHZsxYyBo",
+      "titulo": "O melhor MOUSEPAD de VIDRO Custo benefício do BRASIL - Dubrenx GBX-pad 40x50Cm",
+      "data": "2024-10-10",
+      "views": 6446,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Mousepad de vidro Dubrenx Bdx-pad 40x50",
+          "url": "https://meli.la/2av29JN",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Loja Dubrenx no Mercado Livre",
+          "url": "https://mercadolivre.com/sec/2VB3mNy",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Mouse Logitech G PRO X Superlight 2 (o que eu uso no vídeo)",
+          "url": "https://amzn.to/3zmfwB4",
+          "loja": "Amazon",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "gpro-superlight-2",
+      "youtube": "EJNQri9fL9c",
+      "titulo": "Unboxing do mouse dos CAMPEÕES:  G PRO X Superlight 2",
+      "data": "2024-09-17",
+      "views": 1435,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Logitech G PRO X Superlight 2",
+          "url": "https://amzn.to/3zmfwB4",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Logitech G PRO X Superlight 2",
+          "url": "https://mercadolivre.com/sec/2qZv4b1",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Logitech G PRO X Superlight 1",
+          "url": "https://amzn.to/3Ow9B04",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Meu mouse antigo, Logitech G903",
+          "url": "https://amzn.to/3tdik0m",
+          "loja": "Amazon",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "alexa-anydesk",
+      "youtube": "VTRYft5ymrA",
+      "titulo": "Seu PC na palma da sua mão (Alexa + AnyDesk)! ✋",
+      "data": "2024-08-29",
+      "views": 1114,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Alexa Echo Pop",
+          "url": "https://meli.la/1rZgY52",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Filtro de linha + DPS iClamper 5 tomadas",
+          "url": "https://amzn.to/3GF5YRF",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Filtro de linha + DPS iClamper 8 tomadas",
+          "url": "https://amzn.to/3GD1mvt",
+          "loja": "Amazon",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "fifine-a20",
+      "youtube": "x_aNNY_PwTM",
+      "titulo": "Som na caixa - FIFINE Ampligame A20",
+      "data": "2024-07-26",
+      "views": 850,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Site da FIFINE",
+          "url": "https://fifinemicrophone.com",
+          "loja": "Site oficial",
+          "grupo": ""
+        },
+        {
+          "nome": "Caixa de som FIFINE AmpliGame A20",
+          "url": "https://s.click.aliexpress.com/e/_DBGZ48B",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Caixa de som FIFINE AmpliGame A20",
+          "url": "https://meli.la/23jUfRn",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Mixer de áudio FIFINE AmpliGame SC3",
+          "url": "https://s.click.aliexpress.com/e/_DEoqCUR",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Microfone FIFINE AmpliGame AM8",
+          "url": "https://s.click.aliexpress.com/e/_DBApxqr",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Caixa de som JBL Charge (loja oficial JBL)",
+          "url": "https://meli.la/1Aszgxw",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "galaxy-book3-360",
+      "youtube": "LNJksS5iONs",
+      "titulo": "Notebook mais FLEXÍVEL que eu já vi - Galaxy Book3 360",
+      "data": "2024-06-25",
+      "views": 3865,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Notebook Samsung Galaxy Book3 360",
+          "url": "https://meli.la/2o6X2WC",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Modelos novos do Galaxy Book (loja oficial Samsung)",
+          "url": "https://meli.la/14F1zUm",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Fone Galaxy Buds 2 Pro",
+          "url": "https://meli.la/1g92NCX",
+          "loja": "Mercado Livre",
+          "grupo": "ECOSSISTEMA SAMSUNG QUE EU USO"
+        },
+        {
+          "nome": "Smartwatch Galaxy Watch6",
+          "url": "https://meli.la/1FXrKE3",
+          "loja": "Mercado Livre",
+          "grupo": "ECOSSISTEMA SAMSUNG QUE EU USO"
+        },
+        {
+          "nome": "Celular Galaxy S23 Ultra (a S Pen funciona no notebook!)",
+          "url": "https://meli.la/17yLAmx",
+          "loja": "Mercado Livre",
+          "grupo": "ECOSSISTEMA SAMSUNG QUE EU USO"
+        }
+      ]
+    },
+    {
+      "slug": "setup-2024",
+      "youtube": "MyxpgmBDvm0",
+      "titulo": "Meu Setup Gamer 2024 | ATUALIZADO!",
+      "data": "2024-06-06",
+      "views": 1230,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Filtro de linha + DPS iClamper 5 tomadas",
+          "url": "https://amzn.to/3GF5YRF",
+          "loja": "Amazon",
+          "grupo": "MESA E ENERGIA"
+        },
+        {
+          "nome": "Filtro de linha + DPS iClamper 8 tomadas",
+          "url": "https://amzn.to/3GD1mvt",
+          "loja": "Amazon",
+          "grupo": "MESA E ENERGIA"
+        },
+        {
+          "nome": "Tampo (folha de porta 2,10 x 0,70 m)",
+          "url": "https://www.leroymerlin.com.br/folha-de-porta-de-giro-de-madeira-solida-lisa-lamina-crua-curupixa-2,10x0,70m-pinhal-portas_89823104",
+          "loja": "Leroy Merlin",
+          "grupo": "MESA E ENERGIA"
+        },
+        {
+          "nome": "Suporte de monitor tipo torre ELG FH160N",
+          "url": "https://meli.la/1mA88PE",
+          "loja": "Mercado Livre",
+          "grupo": "PERIFÉRICOS"
+        },
+        {
+          "nome": "Teclado Logitech G915 TKL",
+          "url": "https://meli.la/1CSAMYy",
+          "loja": "Mercado Livre",
+          "grupo": "PERIFÉRICOS"
+        },
+        {
+          "nome": "Mouse Logitech G903 LIGHTSPEED",
+          "url": "https://amzn.to/3tdik0m",
+          "loja": "Amazon",
+          "grupo": "PERIFÉRICOS"
+        },
+        {
+          "nome": "Dongle Bluetooth Baseus BA04",
+          "url": "https://amzn.to/3wZZQSV",
+          "loja": "Amazon",
+          "grupo": "PERIFÉRICOS"
+        },
+        {
+          "nome": "Microfone FIFINE AmpliGame AM8",
+          "url": "https://s.click.aliexpress.com/e/_DBApxqr",
+          "loja": "AliExpress",
+          "grupo": "ÁUDIO"
+        },
+        {
+          "nome": "Braço de microfone VIJIM LS24",
+          "url": "https://s.click.aliexpress.com/e/_c4d6TRVj",
+          "loja": "AliExpress",
+          "grupo": "ÁUDIO"
+        },
+        {
+          "nome": "Mixer de áudio FIFINE AmpliGame SC3",
+          "url": "https://s.click.aliexpress.com/e/_DEoqCUR",
+          "loja": "AliExpress",
+          "grupo": "ÁUDIO"
+        },
+        {
+          "nome": "Fone KZ EDX Pro",
+          "url": "https://s.click.aliexpress.com/e/_DDxtaKL",
+          "loja": "AliExpress",
+          "grupo": "ÁUDIO"
+        },
+        {
+          "nome": "Caixa de som JBL Charge (loja oficial JBL)",
+          "url": "https://meli.la/1Aszgxw",
+          "loja": "Mercado Livre",
+          "grupo": "ÁUDIO"
+        },
+        {
+          "nome": "Lâmpada inteligente Elgin Color RGB 30W",
+          "url": "https://amzn.to/4aWEy6L",
+          "loja": "Amazon",
+          "grupo": "ILUMINAÇÃO E CÂMERA"
+        },
+        {
+          "nome": "Bastão de luz Ulanzi VL119",
+          "url": "https://s.click.aliexpress.com/e/_DkCDkzd",
+          "loja": "AliExpress",
+          "grupo": "ILUMINAÇÃO E CÂMERA"
+        },
+        {
+          "nome": "Mini luz Ulanzi VL49",
+          "url": "https://s.click.aliexpress.com/e/_DF0UcBp",
+          "loja": "AliExpress",
+          "grupo": "ILUMINAÇÃO E CÂMERA"
+        },
+        {
+          "nome": "GoPro (a minha é a Hero 11; modelos atuais na loja oficial)",
+          "url": "https://meli.la/2RkJ3G6",
+          "loja": "Mercado Livre",
+          "grupo": "ILUMINAÇÃO E CÂMERA"
+        },
+        {
+          "nome": "Alexa Echo Pop",
+          "url": "https://meli.la/1rZgY52",
+          "loja": "Mercado Livre",
+          "grupo": "CASA INTELIGENTE"
+        },
+        {
+          "nome": "Fita de LED inteligente Wi-Fi (Sonoff e parecidas)",
+          "url": "https://meli.la/2Q5kety",
+          "loja": "Mercado Livre",
+          "grupo": "CASA INTELIGENTE"
+        },
+        {
+          "nome": "Notebook Galaxy Book3 360",
+          "url": "https://meli.la/2o6X2WC",
+          "loja": "Mercado Livre",
+          "grupo": "ECOSSISTEMA SAMSUNG"
+        },
+        {
+          "nome": "Celular Galaxy S23 Ultra",
+          "url": "https://meli.la/17yLAmx",
+          "loja": "Mercado Livre",
+          "grupo": "ECOSSISTEMA SAMSUNG"
+        },
+        {
+          "nome": "Smartwatch Galaxy Watch6",
+          "url": "https://meli.la/1FXrKE3",
+          "loja": "Mercado Livre",
+          "grupo": "ECOSSISTEMA SAMSUNG"
+        },
+        {
+          "nome": "Fone Galaxy Buds 2 Pro",
+          "url": "https://meli.la/1g92NCX",
+          "loja": "Mercado Livre",
+          "grupo": "ECOSSISTEMA SAMSUNG"
+        },
+        {
+          "nome": "Processador Intel Core i7-12700K",
+          "url": "https://amzn.to/46WXmRh",
+          "loja": "Amazon",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "Water cooler NZXT Kraken X63 280mm",
+          "url": "https://meli.la/28obgy7",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "Memória Kingston Fury Renegade DDR4 3600MHz",
+          "url": "https://meli.la/2Ebjq9Z",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "SSD Gigabyte AORUS Gen4 (sistema)",
+          "url": "https://meli.la/1FJcL6N",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "SSD Kingston NV2 2TB",
+          "url": "https://meli.la/1ue29UC",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "HD 1TB",
+          "url": "https://meli.la/1CR2Dzr",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "Fonte Corsair RM750 80 Plus Gold",
+          "url": "https://meli.la/1EK4Unk",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        }
+      ]
+    },
+    {
+      "slug": "mixer-sc3",
+      "youtube": "jzYIbbebjwY",
+      "titulo": "O Mixer que vai te Fazer Cantar como um Anjo - FIFINE AmpliGame SC3",
+      "data": "2024-05-21",
+      "views": 13200,
+      "destaque": true,
+      "produtos": [
+        {
+          "nome": "Mixer de áudio FIFINE AmpliGame SC3",
+          "url": "https://s.click.aliexpress.com/e/_DEoqCUR",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Microfone FIFINE AmpliGame AM8 (o que eu uso no vídeo)",
+          "url": "https://s.click.aliexpress.com/e/_DBApxqr",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Cabo de microfone XLR balanceado Santo Angelo",
+          "url": "https://mercadolivre.com/sec/2ASHWDL",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Site oficial da FIFINE",
+          "url": "https://fifinemicrophone.com",
+          "loja": "Site oficial",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "lampada-elgin",
+      "youtube": "PXVTfSVLZkQ",
+      "titulo": "A GIGANTESCA Lampada MAIS Inteligente Elgin 30W",
+      "data": "2024-04-15",
+      "views": 2006,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Lâmpada Inteligente Elgin Color RGB 30W",
+          "url": "https://amzn.to/4aWEy6L",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Lâmpada Inteligente Elgin Color RGB 20W",
+          "url": "https://amzn.to/3UiNuwX",
+          "loja": "Amazon",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "maono-c2neo",
+      "youtube": "9gE_zPybdFA",
+      "titulo": "A Interface de áudio que FUNCIONA e tem TUDO... Maono C2 Neo",
+      "data": "2024-03-16",
+      "views": 10007,
+      "destaque": true,
+      "produtos": [
+        {
+          "nome": "Interface de áudio Maonocaster C2 Neo",
+          "url": "https://meli.la/1KJqvX8",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Cabo de microfone XLR balanceado Santo Angelo",
+          "url": "https://mercadolivre.com/sec/2ASHWDL",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "oficina-vl49",
+      "youtube": "UMFms1DxkHI",
+      "titulo": "ENSINANDO O QUE NÃO SE DEVE FAZER COM A MINI LUZ VL49 - OFICINA DO TUTI",
+      "data": "2024-01-25",
+      "views": 205,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Mini luz Ulanzi VL49",
+          "url": "https://s.click.aliexpress.com/e/_DF0UcBp",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Kit de chaves de precisão",
+          "url": "https://meli.la/2sv9Y57",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Limpa contato",
+          "url": "https://meli.la/1FWeish",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Álcool isopropílico",
+          "url": "https://meli.la/1bR9dNV",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "ssd-m2",
+      "youtube": "04HkdzmCMVM",
+      "titulo": "VC DEVE COMPRAR E INSTALAR SEU SSD M2 LOGO!",
+      "data": "2024-01-11",
+      "views": 4500,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "SSD Kingston NV2 2TB (o que eu comprei)",
+          "url": "https://meli.la/1ue29UC",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "SSD Kingston NV2 1TB",
+          "url": "https://amzn.to/48LycpU",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "SSD Kingston NV2 500GB",
+          "url": "https://amzn.to/4aQpBnK",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Kit de chaves de precisão com extensor",
+          "url": "https://meli.la/1ss1T3R",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "mochila-kf",
+      "youtube": "UP6cKUeX9rA",
+      "titulo": "Minha melhor escolha de mochila - K & F CONCEPT",
+      "data": "2023-12-28",
+      "views": 508,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Mochila K&F Concept Beta 20L",
+          "url": "https://s.click.aliexpress.com/e/_c32H7HGD",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Mochila K&F Concept Beta 20L",
+          "url": "https://meli.la/2EYookd",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "mega-unboxing",
+      "youtube": "kfu37svkC18",
+      "titulo": "Um Mega Unboxing?  - A TAL DA REMESSA CONFORME",
+      "data": "2023-11-14",
+      "views": 225,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Mini luz Ulanzi VL49",
+          "url": "https://s.click.aliexpress.com/e/_DF0UcBp",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Bastão de luz Ulanzi VL119",
+          "url": "https://s.click.aliexpress.com/e/_DkCDkzd",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Tripé Ulanzi MT-08",
+          "url": "https://s.click.aliexpress.com/e/_DeXNbW7",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Power bank Baseus (loja oficial Baseus)",
+          "url": "https://meli.la/2sjia6L",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Microfone FIFINE AmpliGame AM8",
+          "url": "https://s.click.aliexpress.com/e/_DBApxqr",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Braço de microfone VIJIM LS24",
+          "url": "https://s.click.aliexpress.com/e/_c4d6TRVj",
+          "loja": "AliExpress",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "lan-party",
+      "youtube": "fcboANtYn6g",
+      "titulo": "DE UM TREINO DE PERNA PARA LAN HOUSE - LAN PARTY 🖥⌨",
+      "data": "2023-09-21",
+      "views": 210,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Cabo de rede Cat6 de 20 metros",
+          "url": "https://meli.la/1R7LETE",
+          "loja": "Mercado Livre",
+          "grupo": "PRA MONTAR A LAN"
+        },
+        {
+          "nome": "Kit alicate de crimpar RJ45 com conectores",
+          "url": "https://meli.la/2PmEQ3r",
+          "loja": "Mercado Livre",
+          "grupo": "PRA MONTAR A LAN"
+        },
+        {
+          "nome": "Teclado Logitech G915 TKL",
+          "url": "https://meli.la/1CSAMYy",
+          "loja": "Mercado Livre",
+          "grupo": "O QUE EU LEVEI DO MEU SETUP"
+        },
+        {
+          "nome": "Mouse Logitech G903 LIGHTSPEED",
+          "url": "https://amzn.to/3tdik0m",
+          "loja": "Amazon",
+          "grupo": "O QUE EU LEVEI DO MEU SETUP"
+        },
+        {
+          "nome": "Microfone FIFINE AmpliGame AM8",
+          "url": "https://s.click.aliexpress.com/e/_DBApxqr",
+          "loja": "AliExpress",
+          "grupo": "O QUE EU LEVEI DO MEU SETUP"
+        }
+      ]
+    },
+    {
+      "slug": "fifine-am8",
+      "youtube": "bsfMSA6321c",
+      "titulo": "Melhor microfone dinâmico - FIFINE AM8",
+      "data": "2023-09-12",
+      "views": 2169,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Microfone FIFINE AmpliGame AM8",
+          "url": "https://s.click.aliexpress.com/e/_DBApxqr",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Microfone FIFINE AmpliGame AM8",
+          "url": "https://amzn.to/3GUQ1Hf",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Microfone FIFINE AmpliGame A6V (meu antigo)",
+          "url": "https://s.click.aliexpress.com/e/_DknIvWN",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Fone KZ EDX Pro (o do retorno)",
+          "url": "https://s.click.aliexpress.com/e/_DDxtaKL",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Cabo de microfone XLR balanceado Santo Angelo",
+          "url": "https://mercadolivre.com/sec/2ASHWDL",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Cabo extensor USB 3.0 UGREEN 3 metros",
+          "url": "https://meli.la/2rfSyPu",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Suporte de mesa VIJIM LS01",
+          "url": "https://s.click.aliexpress.com/e/_c4noIobF",
+          "loja": "AliExpress",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "kz-edx-pro",
+      "youtube": "qHspHn7kUFA",
+      "titulo": "Uma Excelente Escolha para NÃO Ficar CALVO - KZ EDX Pro Ideal para FPS",
+      "data": "2023-08-17",
+      "views": 8948,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Fone KZ EDX Pro",
+          "url": "https://s.click.aliexpress.com/e/_DDxtaKL",
+          "loja": "AliExpress",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "troquei-tampo",
+      "youtube": "IKKa2_NW154",
+      "titulo": "TROQUEI O TAMPO DA MINHA MESA",
+      "data": "2023-08-08",
+      "views": 259,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Tampo novo (folha de porta 2,10 x 0,70 m)",
+          "url": "https://www.leroymerlin.com.br/folha-de-porta-de-giro-de-madeira-solida-lisa-lamina-crua-curupixa-2,10x0,70m-pinhal-portas_89823104",
+          "loja": "Leroy Merlin",
+          "grupo": ""
+        },
+        {
+          "nome": "Calha J organizadora pra baixo da mesa",
+          "url": "https://amzn.to/428dA96",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Fita dupla face 3M VHB",
+          "url": "https://amzn.to/49MvXUy",
+          "loja": "Amazon",
+          "grupo": ""
+        }
+      ]
+    },
+    {
+      "slug": "limpar-pc",
+      "youtube": "7Nzb7PwQWoA",
+      "titulo": "COMO LIMAPR SEU PC GAMER 💻🕹️",
+      "data": "2023-07-05",
+      "views": 440,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Álcool isopropílico",
+          "url": "https://meli.la/1bR9dNV",
+          "loja": "Mercado Livre",
+          "grupo": "O QUE EU USO NA LIMPEZA"
+        },
+        {
+          "nome": "Pincel antiestático",
+          "url": "https://meli.la/1N5rPWi",
+          "loja": "Mercado Livre",
+          "grupo": "O QUE EU USO NA LIMPEZA"
+        },
+        {
+          "nome": "Limpa contato",
+          "url": "https://meli.la/1FWeish",
+          "loja": "Mercado Livre",
+          "grupo": "O QUE EU USO NA LIMPEZA"
+        },
+        {
+          "nome": "Suporte de placa de vídeo Lian Li GB-002",
+          "url": "https://meli.la/2Ep2FoA",
+          "loja": "Mercado Livre",
+          "grupo": "CITADOS NO VÍDEO"
+        },
+        {
+          "nome": "Water cooler NZXT Kraken X63 280mm",
+          "url": "https://meli.la/28obgy7",
+          "loja": "Mercado Livre",
+          "grupo": "CITADOS NO VÍDEO"
+        },
+        {
+          "nome": "Gabinete NZXT H510 Flow (o sucessor é o H5 Flow)",
+          "url": "https://mercadolivre.com/sec/29cfcBp",
+          "loja": "Mercado Livre",
+          "grupo": "CITADOS NO VÍDEO"
+        }
+      ]
+    },
+    {
+      "slug": "esconder-cabos",
+      "youtube": "eMvRB29KJ_U",
+      "titulo": "COMO ESCONDER OS CABOS DO SEU SETUP | R$0 a R$100",
+      "data": "2023-06-12",
+      "views": 16451,
+      "destaque": true,
+      "produtos": [
+        {
+          "nome": "Cabo HDMI 3 metros",
+          "url": "https://meli.la/2UsNBdD",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Cabo DisplayPort 3 metros",
+          "url": "https://amzn.to/3uv2uOR",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Fita velcro organizadora (rolo, a que eu mais indico)",
+          "url": "https://amzn.to/3QXs0nB",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Abraçadeira de velcro (a que fica presa no fio)",
+          "url": "https://meli.la/21NuJvr",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Clips adesivos pra prender os fios",
+          "url": "https://meli.la/1XwrxKK",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Calha J organizadora pra baixo da mesa",
+          "url": "https://amzn.to/428dA96",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Fita dupla face 3M VHB",
+          "url": "https://amzn.to/49MvXUy",
+          "loja": "Amazon",
+          "grupo": ""
+        },
+        {
+          "nome": "Filtro de linha + DPS iClamper 5 tomadas",
+          "url": "https://amzn.to/3GF5YRF",
+          "loja": "Amazon",
+          "grupo": "TAMBÉM APARECEM NO SETUP"
+        },
+        {
+          "nome": "Filtro de linha + DPS iClamper 8 tomadas",
+          "url": "https://amzn.to/3GD1mvt",
+          "loja": "Amazon",
+          "grupo": "TAMBÉM APARECEM NO SETUP"
+        },
+        {
+          "nome": "Fita de LED inteligente Wi-Fi (Sonoff e parecidas)",
+          "url": "https://meli.la/2Q5kety",
+          "loja": "Mercado Livre",
+          "grupo": "TAMBÉM APARECEM NO SETUP"
+        }
+      ]
+    },
+    {
+      "slug": "setup-2023",
+      "youtube": "gIVZXCy1et4",
+      "titulo": "Meu Setup | 2023",
+      "data": "2023-05-30",
+      "views": 5963,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Mouse Logitech G903 LIGHTSPEED",
+          "url": "https://amzn.to/3tdik0m",
+          "loja": "Amazon",
+          "grupo": "MEU SETUP"
+        },
+        {
+          "nome": "Teclado Logitech G915 TKL",
+          "url": "https://meli.la/1CSAMYy",
+          "loja": "Mercado Livre",
+          "grupo": "MEU SETUP"
+        },
+        {
+          "nome": "Fone Samsung Galaxy Buds 2 Pro",
+          "url": "https://meli.la/1g92NCX",
+          "loja": "Mercado Livre",
+          "grupo": "MEU SETUP"
+        },
+        {
+          "nome": "Suporte de monitor tipo torre ELG FH160N",
+          "url": "https://meli.la/1mA88PE",
+          "loja": "Mercado Livre",
+          "grupo": "MEU SETUP"
+        },
+        {
+          "nome": "Microfone FIFINE AmpliGame A6V (USB)",
+          "url": "https://s.click.aliexpress.com/e/_DknIvWN",
+          "loja": "AliExpress",
+          "grupo": "MEU SETUP"
+        },
+        {
+          "nome": "Braço de microfone VIJIM LS24",
+          "url": "https://s.click.aliexpress.com/e/_c4d6TRVj",
+          "loja": "AliExpress",
+          "grupo": "MEU SETUP"
+        },
+        {
+          "nome": "Filtro de linha + DPS iClamper 5 tomadas",
+          "url": "https://amzn.to/3GF5YRF",
+          "loja": "Amazon",
+          "grupo": "MEU SETUP"
+        },
+        {
+          "nome": "Filtro de linha + DPS iClamper 8 tomadas",
+          "url": "https://amzn.to/3GD1mvt",
+          "loja": "Amazon",
+          "grupo": "MEU SETUP"
+        },
+        {
+          "nome": "Processador Intel Core i7-12700K",
+          "url": "https://amzn.to/46WXmRh",
+          "loja": "Amazon",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "Water cooler NZXT Kraken X63 280mm",
+          "url": "https://meli.la/28obgy7",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "Memória Kingston Fury Renegade DDR4 3600MHz",
+          "url": "https://meli.la/2Ebjq9Z",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "SSD Gigabyte AORUS Gen4",
+          "url": "https://meli.la/1FJcL6N",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "HD 1TB",
+          "url": "https://meli.la/1CR2Dzr",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        },
+        {
+          "nome": "Fonte Corsair RM750 80 Plus Gold",
+          "url": "https://meli.la/1EK4Unk",
+          "loja": "Mercado Livre",
+          "grupo": "MEU PC"
+        }
+      ]
+    }
+  ]
+}
