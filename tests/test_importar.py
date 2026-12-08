@@ -42,6 +42,30 @@ def test_extrair_produtos():
     assert [p["url"] for p in pulados] == ["https://www.testufo.com", "https://www.instagram.com/edu_de_melo/"]
 
 
+def test_nome_numa_linha_e_varios_links_embaixo():
+    desc = "DDPAI Mola N3 Pro Dash Cam: \nhttps://s.click.aliexpress.com/e/_c43memZz\nhttps://mercadolivre.com/sec/2cHpMiT\n"
+    produtos, _ = extrair_produtos(desc)
+    assert [(p["nome"], p["loja"]) for p in produtos] == [
+        ("DDPAI Mola N3 Pro Dash Cam", "AliExpress"), ("DDPAI Mola N3 Pro Dash Cam", "Mercado Livre")]
+
+
+def test_limpa_enfeites_do_nome_e_do_grupo():
+    desc = ("🛒 LINKS DE COMPRA RS:\n"
+            "▪️ Filtro de Ar RS 1.6: https://meli.la/1uC6xj8\n"
+            "⚙️ CÓDIGOS E PEÇAS:\n"
+            "Luz de Cortesia (Original VW): 🔗 Link https://lista.mercadolivre.com.br/3b0947113\n"
+            "Headset H13 (AliExpress): https://s.click.aliexpress.com/e/_onFHhn7\n"
+            "PRODUTOS DO VÍDEO:\n"
+            "Headset H13 (Mercado Livre): https://meli.la/2pcD1x7\n")
+    produtos, _ = extrair_produtos(desc)
+    assert [(p["nome"], p["grupo"]) for p in produtos] == [
+        ("Filtro de Ar RS 1.6", "LINKS DE COMPRA RS"),
+        ("Luz de Cortesia (Original VW)", "CÓDIGOS E PEÇAS"),
+        ("Headset H13", "CÓDIGOS E PEÇAS"),
+        ("Headset H13", ""),
+    ]
+
+
 def test_extrair_produtos_vazio():
     assert extrair_produtos("") == ([], [])
     assert extrair_produtos(None) == ([], [])

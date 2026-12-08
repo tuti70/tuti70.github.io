@@ -26,7 +26,13 @@ PERFIL = {
 }
 RE_URL = re.compile(r"https?://[^\s<>\"')\]]+")
 IGNORAR = ("/social/otuti/lists", "tuti70.github.io")
-GRUPOS_GENERICOS = {"LINKS DE COMPRA", "ONDE COMPRAR"}
+GRUPOS_GENERICOS = {"LINKS DE COMPRA", "ONDE COMPRAR", "PRODUTOS DO VÍDEO"}
+RE_LOJA_ENTRE_PARENTESES = re.compile(r"\s*\((AliExpress|Mercado Livre|Amazon)\)", re.IGNORECASE)
+
+
+def _aparar(texto):
+    """Tira enfeite das pontas (emoji, marcador, dois-pontos), mas mantém parênteses."""
+    return re.sub(r"^[^\w(]+|[^\w)]+$", "", texto)
 
 
 def _fim(linha):
@@ -38,19 +44,21 @@ def _grupo(linha):
     t = linha.strip()
     if not t.endswith(":") or RE_URL.search(t):
         return None
-    nome = t[:-1].strip()
+    nome = _aparar(t[:-1])
     if not nome or nome != nome.upper() or not any(c.isalpha() for c in nome):
         return None
     return "" if nome in GRUPOS_GENERICOS else nome
 
 
 def _rotulo(linha):
-    return RE_URL.sub("", linha).replace("https:", "").strip().strip(":-–—|•").strip()
+    texto = RE_URL.sub("", linha).replace("https:", "")
+    texto = re.sub(r"🔗\s*(Link)?", "", texto)
+    return _aparar(RE_LOJA_ENTRE_PARENTESES.sub("", texto))
 
 
 def extrair_produtos(descricao):
     produtos, pulados, vistos = [], [], set()
-    grupo, anterior = "", ""
+    grupo, anterior = "", ""  # anterior = última linha com texto e sem link (nome pros links de baixo)
     for linha in (descricao or "").splitlines():
         if _fim(linha):
             break
@@ -67,10 +75,10 @@ def extrair_produtos(descricao):
             if not loja:
                 pulados.append({"url": url, "linha": linha.strip()})
                 continue
-            nome = _rotulo(linha) or (_rotulo(anterior) if anterior and not RE_URL.search(anterior) else "")
+            nome = _rotulo(linha) or _rotulo(anterior)
             vistos.add(url)
             produtos.append({"nome": nome, "url": url, "loja": loja, "grupo": grupo})
-        if linha.strip():
+        if linha.strip() and not RE_URL.search(linha):
             anterior = linha
     return produtos, pulados
 
