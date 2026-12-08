@@ -35,7 +35,10 @@ Uma página própria pro **link da bio** do Otuti, focada em **vender pelos link
 | `estilo.css` | Visual escuro estilo YouTube |
 | `app.js` | Lê o `vitrine.json` e monta a página (topo, mais vistos, busca, vídeos) |
 | `vitrine.json` | **Todo o conteúdo**: perfil, vídeos e produtos |
-| `ferramentas/importar.py` | Estreia: puxa os produtos das descrições em `canal-otuti\faxina-descricoes` |
+| `ferramentas/importar.py` | Estreia: puxa os produtos das descrições que o Painel já coletou (`V:\Claude\painel\dados\canais\yt-otuti.json`: 37 vídeos longos, já com a faxina). Também adiciona 1 vídeo novo (`--video`) |
+| `ferramentas/vitrine_lib.py` | Peças comuns: lojas, slug, ler/gravar o JSON |
+| `foto.jpg` | Foto do canal (cópia de `canal-otuti\inscreva-se-yt\avatar.jpg`) |
+| `_config.yml` | Esconde do site as pastas internas (`docs`, `ferramentas`, `tests`) |
 | `ferramentas/destaques.py` | Lê as views do Painel (`V:\Claude\painel\dados`) e marca o top 6 |
 | `ferramentas/checar.py` | Trava a publicação se o `vitrine.json` tiver erro |
 | `.gitignore` | Ignora `.superpowers/` (mockups da conversa) |
@@ -51,7 +54,7 @@ Só HTML, CSS e JS puro. **Sem build, sem framework.**
   "perfil": {
     "nome": "Otuti",
     "frase": "carro, setup e tecnologia",
-    "foto": "<link da foto do canal, pego na estreia>",
+    "foto": "foto.jpg",
     "botoes": [
       { "rotulo": "YouTube",    "url": "https://www.youtube.com/@otuti" },
       { "rotulo": "TikTok",     "url": "https://www.tiktok.com/@uaieotuti" },
@@ -70,7 +73,7 @@ Só HTML, CSS e JS puro. **Sem build, sem framework.**
       "views": 12345,
       "destaque": false,
       "produtos": [
-        { "nome": "Lâmpada Inteligente Elgin Color RGB 30W", "url": "https://amzn.to/4aWEy6L", "loja": "Amazon" }
+        { "nome": "Lâmpada Inteligente Elgin Color RGB 30W", "url": "https://amzn.to/4aWEy6L", "loja": "Amazon", "grupo": "" }
       ]
     }
   ]
@@ -80,7 +83,8 @@ Só HTML, CSS e JS puro. **Sem build, sem framework.**
 **Regras:**
 
 - `slug` = endereço do vídeo (`tuti70.github.io/#lampada-elgin`): minúsculo, sem acento, com hífen, **único**
-- `loja` = `Mercado Livre`, `Amazon`, `AliExpress` ou `Site oficial`. Aparece no botão ("Comprar na Amazon")
+- `loja` = `Mercado Livre`, `Amazon`, `AliExpress`, `Site oficial` ou `Leroy Merlin`. Aparece no botão ("Comprar na Amazon")
+- `grupo` = seção da descrição (ex.: `MEU PC`, `MEU KIT FIFINE`). Vazio = sem título. Nos vídeos de setup, a lista fica separada por seção
 - Capa = `https://i.ytimg.com/vi/<youtube>/mqdefault.jpg`, sem precisar subir imagem
 - Produto **"saiu de linha"** (sem link) **não entra**
 - `destaque` é preenchido pelo `destaques.py` (top 6 por views)
@@ -115,7 +119,7 @@ Feita primeiro pro **celular**, de cima pra baixo:
 
 ### Estreia (uma vez)
 
-1. `importar.py` lê os MDs da faxina e pega o bloco **"LINKS DE COMPRA"** de cada um
+1. `importar.py` lê as descrições do `yt-otuti.json` do Painel (até a linha "Seja membro") e pega cada linha `Nome: link` de loja. Pula a "Minha lista de produtos" e o que não é loja (Instagram, YouTube...)
 2. Gera o `vitrine.json` + um **`revisao-estreia.md`** fácil de ler (vídeo → produtos → links)
 3. **Ele revisa** e aprova
 4. `destaques.py` → `checar.py` → criar o repositório `tuti70.github.io` → ligar o Pages
@@ -159,7 +163,7 @@ O `links.py` do [[painel/README|Painel]] passa a ler também os links do `vitrin
 ## 🧪 Testes
 
 - `checar.py` com um JSON bom e um JSON com cada erro da lista acima
-- `importar.py` testado nos MDs reais da faxina (conferir a contagem de vídeos e produtos)
+- `importar.py` testado com descrições de exemplo e depois com o `yt-otuti.json` real (conferir a contagem de vídeos e produtos)
 - `app.js`: busca com e sem acento, link `#slug` que existe e que não existe, JSON quebrado
 - Conferência visual no Chrome (celular 390 px e computador)
 
