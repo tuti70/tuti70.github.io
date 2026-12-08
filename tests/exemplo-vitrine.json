@@ -1,0 +1,23 @@
+{
+  "perfil": {
+    "nome": "Otuti",
+    "frase": "Carro, setup e tecnologia",
+    "foto": "foto.jpg",
+    "botoes": [
+      { "rotulo": "YouTube", "url": "https://www.youtube.com/@otuti" },
+      { "rotulo": "TikTok", "url": "https://www.tiktok.com/@uaieotuti" },
+      { "rotulo": "PIX", "url": "https://livepix.gg/otuti" }
+    ]
+  },
+  "videos": [
+    { "slug": "monitor-oled", "youtube": "9gQOYHw4bOQ", "titulo": "Monitor OLED e tudo isso mesmo? SAMSUNG Odyssey OLED G6", "data": "2025-05-08", "views": 41000, "destaque": true,
+      "produtos": [
+        { "nome": "Monitor Samsung Odyssey OLED G6 360Hz", "url": "https://meli.la/1FbHipG", "loja": "Mercado Livre", "grupo": "" },
+        { "nome": "Suporte de monitor", "url": "https://amzn.to/4aWEy6L", "loja": "Amazon", "grupo": "MESA" }
+      ] },
+    { "slug": "lampada-elgin", "youtube": "PXVTfSVLZkQ", "titulo": "Lâmpada Elgin 30W", "data": "2024-05-10", "views": 900, "destaque": true,
+      "produtos": [ { "nome": "Lâmpada Inteligente Elgin Color RGB 30W", "url": "https://amzn.to/4aWEy6L", "loja": "Amazon", "grupo": "" } ] },
+    { "slug": "capa-quebrada", "youtube": "xxxxxxxxxxx", "titulo": "Vídeo com capa que não existe", "data": "2023-01-01", "views": 1, "destaque": false,
+      "produtos": [ { "nome": "Braço FIFINE BM88", "url": "https://s.click.aliexpress.com/e/_DBujazP", "loja": "AliExpress", "grupo": "" } ] }
+  ]
+}
