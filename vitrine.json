@@ -32,11 +32,33 @@
   },
   "videos": [
     {
+      "slug": "pistoes-capo-208",
+      "youtube": "6RlCtTAPmf4",
+      "titulo": "Coloquei PISTÕES no capô do Peugeot 208 (adeus varetinha!)",
+      "data": "2026-12-08",
+      "views": 144,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Kit pistão/amortecedor de capô Peugeot 208",
+          "url": "https://meli.la/1kKiirt",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Capinha de acabamento da carcaça",
+          "url": "https://meli.la/33zNdKT",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
       "slug": "revisao-208",
       "youtube": "vFMhPDQcx9Y",
       "titulo": "Revisão Peugeot 208: óleo 5W30, filtros e freio a tambor",
       "data": "2026-11-25",
-      "views": 142,
+      "views": 146,
       "destaque": false,
       "produtos": [
         {
@@ -64,7 +86,7 @@
       "youtube": "v3g9azo-3HI",
       "titulo": "Instalei Filtro de Ar Esportivo RS Filters no Peugeot 208! O som MUDOU?",
       "data": "2026-09-10",
-      "views": 1527,
+      "views": 1543,
       "destaque": false,
       "produtos": [
         {
@@ -104,7 +126,7 @@
       "youtube": "iwy0ZbNin8Y",
       "titulo": "Instalei luz de cortesia no Peugeot 208 (Queimei um fusível!)",
       "data": "2026-01-22",
-      "views": 1101,
+      "views": 1104,
       "destaque": false,
       "produtos": [
         {
@@ -132,7 +154,7 @@
       "youtube": "QoJ9XiB6kRw",
       "titulo": "Como instalar Dashcam sem fios aparentes: DDPAI N3 Dual + Adaptador OBD",
       "data": "2026-01-08",
-      "views": 17320,
+      "views": 17401,
       "destaque": true,
       "produtos": [
         {
@@ -184,7 +206,7 @@
       "youtube": "zTQSiKZexHc",
       "titulo": "Primeiros Mods para o Peugeot 208: Seta Sequencial e LEDs Internos",
       "data": "2025-09-19",
-      "views": 600,
+      "views": 604,
       "destaque": false,
       "produtos": [
         {
@@ -258,7 +280,7 @@
       "youtube": "PzsvtarBPHY",
       "titulo": "Troquei meu GABINETE GAMER - NZXT H6 Flow",
       "data": "2025-07-22",
-      "views": 1210,
+      "views": 1218,
       "destaque": false,
       "produtos": [
         {
@@ -338,7 +360,7 @@
       "youtube": "9gQOYHw4bOQ",
       "titulo": "Monitor OLED e tudo isso mesmo? SAMSUNG Odyssey OLED G6 360Hz 27\"",
       "data": "2025-05-08",
-      "views": 41000,
+      "views": 41020,
       "destaque": true,
       "produtos": [
         {
@@ -376,7 +398,7 @@
       "youtube": "291FIDsFjpE",
       "titulo": "Isso e para vc que faz live streams - FIFINE D6",
       "data": "2025-03-24",
-      "views": 3119,
+      "views": 3121,
       "destaque": false,
       "produtos": [
         {
@@ -398,7 +420,7 @@
       "youtube": "5NFAkDcIaKg",
       "titulo": "O melhor headset para FPS: Logitech G PRO X 2 testado",
       "data": "2025-01-28",
-      "views": 11072,
+      "views": 11085,
       "destaque": true,
       "produtos": [
         {
@@ -432,7 +454,7 @@
       "youtube": "8WGF5KM_zHA",
       "titulo": "Melhor combinação Mouse e Teclado sem fio - Attack Shark X11 e K86 TKL com Telinha",
       "data": "2025-01-14",
-      "views": 716,
+      "views": 717,
       "destaque": false,
       "produtos": [
         {
@@ -534,7 +556,7 @@
       "youtube": "3p2sU3H8MrE",
       "titulo": "Agora estou com Kit completo FIFINE - Suporte de microfone BM88",
       "data": "2024-10-25",
-      "views": 1658,
+      "views": 1659,
       "destaque": false,
       "produtos": [
         {
@@ -580,7 +602,7 @@
       "youtube": "SzCHZsxYyBo",
       "titulo": "O melhor MOUSEPAD de VIDRO Custo benefício do BRASIL - Dubrenx GBX-pad 40x50Cm",
       "data": "2024-10-10",
-      "views": 6446,
+      "views": 6449,
       "destaque": false,
       "produtos": [
         {
@@ -642,7 +664,7 @@
       "youtube": "VTRYft5ymrA",
       "titulo": "Seu PC na palma da sua mão (Alexa + AnyDesk)! ✋",
       "data": "2024-08-29",
-      "views": 1114,
+      "views": 1115,
       "destaque": false,
       "produtos": [
         {
@@ -670,7 +692,7 @@
       "youtube": "x_aNNY_PwTM",
       "titulo": "Som na caixa - FIFINE Ampligame A20",
       "data": "2024-07-26",
-      "views": 850,
+      "views": 851,
       "destaque": false,
       "produtos": [
         {
@@ -974,7 +996,7 @@
       "youtube": "PXVTfSVLZkQ",
       "titulo": "A GIGANTESCA Lampada MAIS Inteligente Elgin 30W",
       "data": "2024-04-15",
-      "views": 2006,
+      "views": 2007,
       "destaque": false,
       "produtos": [
         {
@@ -1336,7 +1358,7 @@
       "youtube": "eMvRB29KJ_U",
       "titulo": "COMO ESCONDER OS CABOS DO SEU SETUP | R$0 a R$100",
       "data": "2023-06-12",
-      "views": 16451,
+      "views": 16452,
       "destaque": true,
       "produtos": [
         {
