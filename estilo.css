@@ -140,7 +140,18 @@ svg { display: block; }
 .chip.amazon { background: var(--amazon); }
 .chip.ali { background: var(--ali); color: #fff; }
 .chip.outra { background: var(--texto); }
-.ver { display: inline-block; margin: 14px 4px 0; font-size: 14px; color: var(--texto2); text-decoration: underline; text-underline-offset: 3px; }
+/* Assistir o vídeo: botão de verdade, com o play vermelho do YouTube */
+.assistir { display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 10px 16px 10px 10px;
+  border-radius: 14px; background: rgba(255, 0, 51, .12); border: 1px solid rgba(255, 0, 51, .45);
+  transition: background-color .15s, border-color .15s; }
+.assistir .play { flex: none; width: 42px; height: 42px; border-radius: 11px; display: grid; place-items: center;
+  background: #ff0033; color: #fff; }
+.assistir .play svg { width: 24px; height: 24px; }
+.assistir span:nth-child(2) { flex: 1; }
+.assistir b { display: block; font-size: 15px; font-weight: 600; }
+.assistir small { display: block; font-size: 13px; color: var(--texto2); }
+.assistir .seta-dir { margin-right: 4px; border-color: var(--texto); }
+@media (hover: hover) { .assistir:hover { background: rgba(255, 0, 51, .22); border-color: #ff0033; } }
 
 /* ---------- Avisos e rodapé ---------- */
 .aviso { text-align: center; color: var(--texto2); padding: 40px 0; }
@@ -148,6 +159,11 @@ svg { display: block; }
 .botao-simples, .aviso button { display: inline-block; padding: 10px 18px; border-radius: 999px; border: 0;
   background: var(--texto); color: #111; font-weight: 600; cursor: pointer; }
 footer { text-align: center; color: var(--texto2); font-size: 13px; padding: 36px 0 0; }
+
+/* PC: no celular fica igual; em tela grande a página toda cresce por igual */
+@media (min-width: 1000px) and (min-height: 650px) {
+  .pagina { max-width: 560px; zoom: 1.22; }
+}
 
 @media (max-width: 380px) {
   .nome { font-size: 28px; }

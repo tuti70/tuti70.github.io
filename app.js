@@ -91,7 +91,10 @@
         <span class="seta" aria-hidden="true"></span>
       </summary>
       <div class="corpo">${produtos}
-        <a class="ver" href="${youtube(v.youtube)}" ${externo}>Assistir o vídeo no YouTube</a></div>
+        <a class="assistir" href="${youtube(v.youtube)}" ${externo}>
+          <span class="play">${ICONE.YouTube}</span>
+          <span><b>Assistir o vídeo</b><small>Abre no YouTube</small></span>
+          <span class="seta-dir" aria-hidden="true"></span></a></div>
     </details>`;
   }
 

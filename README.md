@@ -27,7 +27,8 @@ Tudo o que aparece na página vem do arquivo **`vitrine.json`**.
 
 | Versão | Data | Como era |
 |---|---|---|
-| **v2.0** | 13/12/2026 | Estilo Linktree, escuro e moderno: foto desfocada no topo, vídeo novo em destaque, Meus indicados (ML, Amazon, AliExpress), vídeos em linhas que abrem |
+| **v2.1** | 14/12/2026 | "Assistir o vídeo" virou botão vermelho do YouTube; no PC a página fica ~20% maior (no celular igual) |
+| v2.0 | 13/12/2026 | Estilo Linktree, escuro e moderno: foto desfocada no topo, vídeo novo em destaque, Meus indicados (ML, Amazon, AliExpress), vídeos em linhas que abrem |
 | v1.0 | 08/12/2026 | Primeira vitrine, visual do YouTube (cartões grandes por vídeo) |
 
 Pra voltar a uma versão antiga, é só me pedir: "volta o link pra v1".
