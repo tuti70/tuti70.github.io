@@ -37,9 +37,11 @@
   }
 
   function htmlBotoes(p, novo) {
+    const grande = `https://i.ytimg.com/vi/${encodeURIComponent(novo?.youtube || "")}/maxresdefault.jpg`;
     const fixo = novo ? `<a class="botao novo" href="#${esc(novo.slug)}">
-        <img src="${C.capa(novo.youtube)}" alt="">
-        <span><small>Produtos do vídeo novo</small><b>${esc(novo.titulo)}</b></span></a>` : "";
+        <span class="capa-grande"><img src="${grande}" data-reserva="${C.capa(novo.youtube)}" alt=""><span class="selo">Vídeo novo</span></span>
+        <span class="texto"><span><b>${esc(novo.titulo)}</b><small>Ver os produtos do vídeo</small></span>
+          <span class="seta-dir" aria-hidden="true"></span></span></a>` : "";
     return fixo + (p.botoes || []).filter((b) => !REDES.includes(b.rotulo)).map((b) =>
       `<a class="botao" href="${esc(b.url)}" ${externo}>
         <span class="ic">${ICONE[b.rotulo] || ICONE.link}</span>
@@ -128,6 +130,11 @@
     if (img.tagName !== "IMG" || img.classList.contains("foto")) return;
     // o YouTube devolve uma imagem cinza de 120 px quando a capa não existe
     if (ev.type === "load" && img.naturalWidth > 120) return;
+    if (img.dataset.reserva) {   // capa grande ainda não existe: usa a média
+      img.src = img.dataset.reserva;
+      delete img.dataset.reserva;
+      return;
+    }
     img.style.visibility = "hidden";
   }
 
@@ -154,6 +161,7 @@
     const contagem = C.contarLojas(VIDEOS);
 
     $("#topo").innerHTML = htmlTopo(perfil);
+    if (perfil.foto) $("#fundo-img").style.backgroundImage = `url("${encodeURI(perfil.foto)}")`;
     $("#botoes").innerHTML = htmlBotoes(perfil, VIDEOS[0]);
     if ((perfil.lojas || []).length) {
       $("#lojas").innerHTML = htmlLojas(perfil, new Map(contagem));
