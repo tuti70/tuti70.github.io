@@ -9,6 +9,15 @@ Tudo o que aparece na página vem do arquivo **`vitrine.json`**.
 
 ---
 
+## 📨 Mandar o link de um vídeo pra alguém
+
+Exemplo: https://tuti70.github.io/#pistoes-capo-208
+
+- Abre a página já **no vídeo**, aberto, com borda amarela: produtos + botão "Assistir o vídeo"
+- **Não sabe o nome do vídeo?** Abre a página, toca no vídeo e copia o endereço lá em cima: ele já vira o `#nome` sozinho
+
+---
+
 ## ✏️ Trocar um link sozinho (pelo site do GitHub)
 
 1. Abre https://github.com/tuti70/tuti70.github.io/blob/main/vitrine.json
