@@ -23,6 +23,26 @@ Tudo o que aparece na página vem do arquivo **`vitrine.json`**.
 
 ---
 
+## 🏷️ Versões
+
+| Versão | Data | Como era |
+|---|---|---|
+| **v2.0** | 13/12/2026 | Estilo Linktree, escuro e moderno: foto desfocada no topo, vídeo novo em destaque, Meus indicados (ML, Amazon, AliExpress), vídeos em linhas que abrem |
+| v1.0 | 08/12/2026 | Primeira vitrine, visual do YouTube (cartões grandes por vídeo) |
+
+Pra voltar a uma versão antiga, é só me pedir: "volta o link pra v1".
+
+Ver as versões no GitHub: https://github.com/tuti70/tuti70.github.io/tags
+
+---
+
+## 🛍️ Topo da página (no `vitrine.json`, em `perfil`)
+
+- `botoes`: YouTube, TikTok e Instagram viram ícones redondos. Os outros viram botões grandes. `sub` é a frase pequena embaixo do botão.
+- `lojas`: os blocos de "Meus indicados". Com `url`, abre a loja. Sem `url`, o bloco mostra na página os produtos daquela loja (é assim no AliExpress).
+
+---
+
 ## 🎬 Vídeo novo (eu faço)
 
 1. Ele posta o vídeo e abre o **Painel** (pra ele pegar a descrição nova)
