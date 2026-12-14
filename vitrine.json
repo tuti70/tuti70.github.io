@@ -18,15 +18,34 @@
       },
       {
         "rotulo": "Otuti Joga",
-        "url": "https://www.youtube.com/@otutiJoga"
+        "url": "https://www.youtube.com/@otutiJoga",
+        "sub": "Meu canal de games"
       },
       {
         "rotulo": "Seja membro",
-        "url": "https://www.youtube.com/channel/UCrlEoFms0QVAM_RB1rbHZbQ/join"
+        "url": "https://www.youtube.com/channel/UCrlEoFms0QVAM_RB1rbHZbQ/join",
+        "sub": "Apoie o canal no YouTube"
       },
       {
         "rotulo": "PIX",
-        "url": "https://livepix.gg/otuti"
+        "url": "https://livepix.gg/otuti",
+        "sub": "Mande um PIX pelo LivePix"
+      }
+    ],
+    "lojas": [
+      {
+        "loja": "Mercado Livre",
+        "rotulo": "Minha lista",
+        "url": "https://www.mercadolivre.com.br/social/otuti/lists"
+      },
+      {
+        "loja": "Amazon",
+        "rotulo": "Minha loja",
+        "url": "https://www.amazon.com.br/shop/otuti0e"
+      },
+      {
+        "loja": "AliExpress",
+        "rotulo": "Ver aqui"
       }
     ]
   },

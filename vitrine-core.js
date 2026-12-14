@@ -52,7 +52,30 @@
     return grupos;
   }
 
-  const api = { normalizar, filtrar, ordenar, destaques, acharSlug, textoBotao, capa, agrupar };
+  function filtrarLoja(videos, loja) {
+    if (!loja) return videos;
+    return videos
+      .map((v) => ({ ...v, produtos: v.produtos.filter((p) => p.loja === loja) }))
+      .filter((v) => v.produtos.length);
+  }
+
+  function contarLojas(videos) {
+    const n = new Map();
+    for (const v of videos) for (const p of v.produtos) n.set(p.loja, (n.get(p.loja) || 0) + 1);
+    return [...n].sort((a, b) => b[1] - a[1]);
+  }
+
+  function lojasDoVideo(v) {
+    return [...new Set(v.produtos.map((p) => p.loja))];
+  }
+
+  const CLASSE = { "Mercado Livre": "ml", "Amazon": "amazon", "AliExpress": "ali" };
+  function classeLoja(loja) {
+    return CLASSE[loja] || "outra";
+  }
+
+  const api = { normalizar, filtrar, ordenar, destaques, acharSlug, textoBotao, capa, agrupar,
+    filtrarLoja, contarLojas, lojasDoVideo, classeLoja };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else raiz.VitrineCore = api;
 })(typeof window !== "undefined" ? window : globalThis);

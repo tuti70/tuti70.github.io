@@ -25,6 +25,12 @@ def erros(vitrine):
     for b in perfil.get("botoes", []):
         if not str(b.get("url", "")).startswith("https://"):
             achados.append(f"botão '{b.get('rotulo')}' sem link https://")
+    for l in perfil.get("lojas", []):
+        if l.get("loja") not in LOJAS:
+            achados.append(f"loja desconhecida no topo: {l.get('loja')}")
+        # sem url = o bloco filtra a página por essa loja (ex.: AliExpress, que não tem loja de afiliado)
+        if "url" in l and not str(l["url"]).startswith("https://"):
+            achados.append(f"loja '{l.get('loja')}' sem link https://")
 
     videos = vitrine.get("videos")
     if not isinstance(videos, list) or not videos:

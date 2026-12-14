@@ -41,6 +41,8 @@ def test_vitrine_boa_passa():
     (lambda v: v["videos"][0].update(titulo="Veja o Pegou o Esquema"), "proibida"),
     (lambda v: v["perfil"]["botoes"].append({"rotulo": "X", "url": "https://youtube.com/@PegouOEsquema"}), "proibida"),
     (lambda v: v["perfil"]["botoes"].append({"rotulo": "X", "url": "www.x.com"}), "botão"),
+    (lambda v: v["perfil"].update(lojas=[{"loja": "Amazon", "url": "amazon.com.br/shop/x"}]), "loja 'Amazon' sem link"),
+    (lambda v: v["perfil"].update(lojas=[{"loja": "Shopee", "url": "https://shopee.com.br"}]), "loja desconhecida no topo"),
     (lambda v: v.update(videos=[]), "nenhum vídeo"),
 ])
 def test_erros_acha_cada_problema(mudar, trecho):

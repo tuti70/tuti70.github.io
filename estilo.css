@@ -1,64 +1,147 @@
+/* Link do Otuti — "a garagem": parede cinza do avatar, adesivo com contorno preto
+   (igual ao texto das thumbnails) e a cor de cada loja nos botões de compra. */
 :root {
-  --fundo: #0f0f0f;
-  --bloco: #1f1f1f;
-  --bloco2: #272727;
-  --texto: #f1f1f1;
-  --texto2: #aaaaaa;
-  --vermelho: #cc0000;
+  --parede: #3d3e4a;
+  --sombra: #2e2f39;
+  --sombra2: #282932;
+  --concreto: #ecebf1;
+  --tinta: #15161b;
+  --amarelo: #ffd21f;
+  --texto: #f4f4f8;
+  --texto2: #c4c4d2;
+  --linha: #5b5c70;
+  --ml: #ffe14a;
+  --amazon: #ffa41c;
+  --ali: #d4381f;
+  --titulo: "Lilita One", "Arial Black", sans-serif;
+  --corpo: "Lexend", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--fundo); color: var(--texto); font-family: Roboto, Arial, sans-serif; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; background: var(--parede); color: var(--texto); font: 16px/1.45 var(--corpo); }
 a { color: inherit; text-decoration: none; }
-.pagina { max-width: 560px; margin: 0 auto; padding: 0 0 40px; }
+button { font: inherit; }
+.pagina { max-width: 520px; margin: 0 auto; padding: 0 18px 48px; }
+:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 3px; }
+svg { display: block; }
 
-/* Topo */
-#topo { text-align: center; padding: 32px 16px 8px; }
-.foto { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; background: var(--vermelho); }
-#topo h1 { font-size: 24px; margin: 10px 0 2px; }
-.frase { color: var(--texto2); font-size: 14px; margin: 0 0 14px; }
-.redes { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
-.redes a { background: var(--bloco2); padding: 8px 14px; border-radius: 18px; font-size: 13px; font-weight: 500; }
-.redes a:hover { background: #3a3a3a; }
+/* ---------- Topo ---------- */
+.topo { text-align: center; padding: 40px 0 0; }
+.foto { width: 124px; height: 124px; border-radius: 50%; object-fit: cover; background: var(--sombra);
+  border: 4px solid #fff; box-shadow: 0 0 0 3px var(--tinta), 6px 7px 0 3px var(--tinta); }
+.nome { font: 400 54px/1 var(--titulo); margin: 22px 0 8px; color: #fff; letter-spacing: 1px;
+  text-shadow:
+    -3px -3px 0 var(--tinta), 0 -3px 0 var(--tinta), 3px -3px 0 var(--tinta), 3px 0 0 var(--tinta),
+    3px 3px 0 var(--tinta), 0 3px 0 var(--tinta), -3px 3px 0 var(--tinta), -3px 0 0 var(--tinta),
+    6px 7px 0 var(--amarelo); }
+.frase { color: var(--texto2); margin: 0 0 20px; font-size: 17px; }
+.redes { display: flex; justify-content: center; gap: 14px; }
+.rede { width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--concreto); color: var(--tinta); border: 2px solid var(--tinta); box-shadow: 3px 4px 0 var(--tinta); }
+.rede svg { width: 24px; height: 24px; }
 
-/* Mais vistos */
-#secao-destaques h2 { font-size: 16px; margin: 22px 16px 10px; }
-.carrossel { display: flex; gap: 10px; overflow-x: auto; padding: 0 16px 6px; scroll-snap-type: x mandatory;
-  scrollbar-width: none; }
-.carrossel a { flex: none; width: 168px; scroll-snap-align: start; }
-.carrossel img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; display: block; background: var(--bloco2); }
-.carrossel span { display: block; font-size: 12px; margin-top: 6px; line-height: 1.3; color: var(--texto2);
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+/* ---------- Adesivo (botões grandes e lojas) ---------- */
+.botao, .loja, .rede { transition: transform .08s, box-shadow .08s; }
+.botao:active, .loja:active, .rede:active { transform: translate(3px, 4px); box-shadow: 0 0 0 var(--tinta); }
+@media (hover: hover) {
+  .botao:hover, .loja:hover, .rede:hover { transform: translate(-1px, -1px); }
+}
 
-/* Busca */
-.busca { padding: 18px 16px 4px; position: sticky; top: 0; background: var(--fundo); z-index: 2; }
-#busca { width: 100%; padding: 12px 16px; border-radius: 22px; border: 1px solid #303030; background: #121212;
-  color: var(--texto); font-size: 15px; outline: none; }
-#busca:focus { border-color: #1c62b9; }
+.botoes { display: grid; gap: 14px; margin-top: 32px; }
+.botao { display: flex; align-items: center; gap: 14px; min-height: 66px; padding: 10px 16px 10px 10px;
+  background: var(--concreto); color: var(--tinta); border: 2px solid var(--tinta); border-radius: 16px;
+  box-shadow: 4px 5px 0 var(--tinta); }
+.botao .ic { flex: none; width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--tinta); color: var(--concreto); }
+.botao .ic svg { width: 24px; height: 24px; }
+.botao b { display: block; font-size: 17px; line-height: 1.25; }
+.botao small { display: block; font-size: 14px; color: #4a4b57; }
+.botao.novo { background: var(--amarelo); padding: 8px 14px 8px 8px; }
+.botao.novo img { flex: none; width: 118px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px;
+  border: 2px solid var(--tinta); background: var(--tinta); }
+.botao.novo small { color: var(--tinta); font-weight: 600; }
+.botao.novo b { font-size: 15px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
-/* Bloco de vídeo */
-.video { background: var(--bloco); border-radius: 14px; margin: 14px 16px; overflow: hidden; scroll-margin-top: 80px;
-  transition: box-shadow .3s; }
-.video.alvo { box-shadow: 0 0 0 3px var(--vermelho); }
-.capa { display: block; position: relative; aspect-ratio: 16 / 9; background: var(--bloco2); }
-.capa img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.capa .titulo-capa { display: none; }
-.capa.sem-capa { display: flex; align-items: center; justify-content: center; padding: 16px; }
-.capa.sem-capa .titulo-capa { display: block; font-weight: 700; text-align: center; }
-.video h3 { font-size: 15px; line-height: 1.35; margin: 12px 14px 8px; }
-.ver { display: inline-block; margin: 0 14px 6px; font-size: 13px; color: var(--texto2); }
-.ver:hover { color: var(--texto); }
-.grupo { font-size: 11px; font-weight: 700; letter-spacing: .6px; color: var(--texto2); margin: 14px 14px 2px; }
-.produto { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--bloco2);
-  margin: 8px 10px; padding: 10px 12px; border-radius: 10px; font-size: 14px; }
-.produto:last-child { margin-bottom: 12px; }
-.produto b { flex: none; background: var(--vermelho); color: #fff; font-size: 12px; font-weight: 500;
-  padding: 7px 12px; border-radius: 16px; }
-.produto:hover b { background: #e00000; }
+/* ---------- Seções ---------- */
+.secao { margin-top: 48px; }
+.secao h2 { font: 400 30px/1.1 var(--titulo); margin: 0 0 6px; color: #fff; letter-spacing: .3px; }
+.sub { margin: 0 0 16px; color: var(--texto2); font-size: 15px; }
 
-/* Avisos */
-.aviso { text-align: center; color: var(--texto2); padding: 40px 16px; }
-.aviso p { font-size: 16px; margin: 0 0 14px; }
-.botao-vermelho, .aviso button { display: inline-block; background: var(--vermelho); color: #fff; border: 0;
-  padding: 10px 18px; border-radius: 20px; font: 500 14px Roboto, Arial, sans-serif; cursor: pointer; }
-footer { text-align: center; color: #717171; font-size: 12px; padding: 24px 16px 0; }
+/* ---------- Lojas ---------- */
+.lojas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.loja { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 124px; padding: 12px;
+  border: 2px solid var(--tinta); border-radius: 16px; box-shadow: 4px 5px 0 var(--tinta);
+  color: var(--tinta); text-align: left; cursor: pointer; }
+.loja.ml { background: var(--ml); }
+.loja.amazon { background: var(--amazon); }
+.loja.ali { background: var(--ali); color: #fff; }
+.loja .ic { width: 36px; height: 36px; margin-bottom: auto; }
+.loja .ic svg { width: 100%; height: 100%; }
+.loja b { font-size: 16px; line-height: 1.15; margin-top: 12px; }
+.loja small { font-size: 14px; }
+.loja[aria-pressed="true"] { transform: translate(3px, 4px); box-shadow: 0 0 0 var(--tinta); }
+
+/* ---------- Mais vistos ---------- */
+.carrossel { display: flex; gap: 12px; overflow-x: auto; margin: 0 -18px; padding: 2px 18px 8px;
+  scroll-snap-type: x mandatory; scroll-padding-inline: 18px; scrollbar-width: none; }
+.carrossel a { flex: none; width: 176px; scroll-snap-align: start; }
+.carrossel img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-radius: 12px;
+  border: 2px solid var(--tinta); background: var(--sombra); }
+.carrossel span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  font-size: 14px; line-height: 1.3; margin-top: 8px; color: var(--texto2); }
+
+/* ---------- Busca e filtro ---------- */
+.busca { position: sticky; top: 0; z-index: 3; background: var(--parede); margin: 0 -18px; padding: 10px 18px 12px; }
+#busca { width: 100%; padding: 13px 16px; border-radius: 14px; border: 2px solid var(--tinta);
+  background: var(--concreto); color: var(--tinta); font: inherit; }
+#busca::placeholder { color: #5c5d6b; }
+.filtros { display: flex; gap: 8px; overflow-x: auto; margin: 10px -18px 0; padding: 0 18px; scrollbar-width: none; }
+.filtros button { flex: none; padding: 8px 13px; border-radius: 999px; border: 2px solid var(--linha);
+  background: transparent; color: var(--texto); font-size: 14px; font-weight: 600; cursor: pointer; }
+.filtros button[aria-pressed="true"] { background: var(--concreto); color: var(--tinta); border-color: var(--tinta); }
+.filtros .n { font-weight: 400; margin-left: 5px; opacity: .8; }
+
+/* ---------- Vídeos ---------- */
+#lista { display: grid; gap: 10px; margin-top: 4px; }
+.video { background: var(--sombra); border-radius: 14px; border: 2px solid transparent; scroll-margin-top: 140px; }
+.video[open] { background: var(--sombra2); }
+.video.alvo { border-color: var(--amarelo); }
+.video summary { display: flex; align-items: center; gap: 12px; padding: 10px; cursor: pointer; list-style: none; border-radius: 12px; }
+.video summary::-webkit-details-marker { display: none; }
+.mini { flex: none; width: 116px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 9px; background: #22232b; }
+.info { flex: 1; }
+.info b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  font-size: 15px; line-height: 1.3; }
+.info small { display: block; margin-top: 4px; font-size: 13px; color: var(--texto2); }
+.seta { flex: none; width: 10px; height: 10px; margin: 0 6px 4px 0; border: solid var(--texto2);
+  border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+.video[open] .seta { transform: rotate(-135deg); margin-bottom: -4px; }
+@media (prefers-reduced-motion: no-preference) { .seta { transition: transform .15s; } }
+
+.corpo { padding: 0 10px 14px; }
+.grupo { font-size: 13px; font-weight: 600; color: var(--texto2); margin: 14px 4px 0; }
+.produto { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px;
+  padding: 10px 10px 10px 14px; border-radius: 12px; background: var(--parede); font-size: 15px; }
+.chip { flex: none; padding: 8px 12px; border-radius: 999px; border: 2px solid var(--tinta); color: var(--tinta);
+  font-size: 13px; font-weight: 600; white-space: nowrap; }
+.chip.ml { background: var(--ml); }
+.chip.amazon { background: var(--amazon); }
+.chip.ali { background: var(--ali); color: #fff; }
+.chip.outra { background: var(--concreto); }
+@media (hover: hover) { .produto:hover { background: #474859; } }
+.ver { display: inline-block; margin: 14px 4px 0; font-size: 14px; color: var(--texto2); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Avisos e rodapé ---------- */
+.aviso { text-align: center; color: var(--texto2); padding: 40px 0; }
+.aviso p { margin: 0 0 14px; }
+.botao-simples, .aviso button { display: inline-block; padding: 10px 18px; border-radius: 999px; border: 2px solid var(--tinta);
+  background: var(--concreto); color: var(--tinta); font-weight: 600; cursor: pointer; }
+footer { text-align: center; color: var(--texto2); font-size: 13px; padding: 36px 0 0; }
+
+@media (max-width: 380px) {
+  .nome { font-size: 46px; }
+  .lojas { gap: 8px; }
+  .loja { padding: 10px; min-height: 116px; }
+  .loja b { font-size: 15px; }
+  .mini { width: 96px; }
+}
