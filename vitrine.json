@@ -51,6 +51,52 @@
   },
   "videos": [
     {
+      "slug": "luz-ambiente-208",
+      "youtube": "lrHL8FvQ8iI",
+      "titulo": "Como instalar LUZ AMBIENTE no carro! (Peugeot 208 com cara de GT)",
+      "data": "2026-12-24",
+      "views": 0,
+      "destaque": false,
+      "produtos": [
+        {
+          "nome": "Kit de luz ambiente que usei (opção \"10 in 1\")",
+          "url": "https://pt.aliexpress.com/item/1005003666858928.html",
+          "loja": "AliExpress",
+          "grupo": ""
+        },
+        {
+          "nome": "Fios para o chicote",
+          "url": "https://meli.la/14LeveR",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Fita isolante de tecido",
+          "url": "https://meli.la/1C4LMSV",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Fusível de derivação",
+          "url": "https://lista.mercadolivre.com.br/derivacao-fusivel-automotivo?matt_word=arhturreantonormandovasconce&matt_tool=35299560",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Multímetro",
+          "url": "https://lista.mercadolivre.com.br/multimetro-digital?matt_word=arhturreantonormandovasconce&matt_tool=35299560",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        },
+        {
+          "nome": "Alicate de corte",
+          "url": "https://lista.mercadolivre.com.br/alicate-de-corte?matt_word=arhturreantonormandovasconce&matt_tool=35299560",
+          "loja": "Mercado Livre",
+          "grupo": ""
+        }
+      ]
+    },
+    {
       "slug": "pistoes-capo-208",
       "youtube": "6RlCtTAPmf4",
       "titulo": "Coloquei PISTÕES no capô do Peugeot 208 (adeus varetinha!)",
